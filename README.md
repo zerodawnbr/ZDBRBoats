@@ -7,6 +7,7 @@
 
 O **ZDBRBoats** é um mod desenvolvido para servidores de DayZ que resolve o problema clássico de botes encalhados em terra firme ou spawnados longe da margem, permitindo que jogadores carreguem embarcações nas mãos e as posicionem com precisão através de um **sistema de holograma**, além de oferecer controle granular de performance, combustível, imunidade e proteção contra decay por modelo de bote.
 
+<img src="https://github.com/zerodawnbr/ZDBRBoats/blob/main/imgs/ZDBRBoats.png">
 ---
 
 ## 📋 Índice
